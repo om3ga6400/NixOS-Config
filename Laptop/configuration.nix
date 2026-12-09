@@ -15,6 +15,7 @@
         efi.canTouchEfiVariables = true;
         grub = {
             enable = true;
+            efiSupport = true;
             devices = ["nodev"];
         };
     };
