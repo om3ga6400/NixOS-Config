@@ -10,9 +10,14 @@
             ./hardware-configuration.nix
         ];
 
-    # Use the systemd-boot EFI boot loader.
-    boot.loader.systemd-boot.enable = true;
-    boot.loader.efi.canTouchEfiVariables = true;
+    # Use the grub EFI boot loader.
+    boot.loader = {
+        efi.canTouchEfiVariables = true;
+        grub = {
+            enable = true;
+            devices = ["nodev"];
+        };
+    };
 
     networking.hostName = "NixOS"; # Define your hostname.
     # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
