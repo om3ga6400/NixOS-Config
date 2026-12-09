@@ -69,6 +69,12 @@
     environment.systemPackages = with pkgs; [
         librewolf
         ghostty
+        fastfetch
+        hyfetch
+        fetch
+        fresh-editor
+        xwayland-satellite
+        fishPlugins.tide
     ];
 
     programs.niri.enable = true;
