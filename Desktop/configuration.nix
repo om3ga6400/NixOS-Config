@@ -106,10 +106,12 @@
     };
 
     services.udisks2.enable = true;
+    services.flatpak.enable = true;
 
     services.displayManager.dux-greeter = {
         enable = true;
         compositor.name = "niri";
+        configHome = "/home/om3ga6400";
     };
     
     users.defaultUserShell = pkgs.fish;
