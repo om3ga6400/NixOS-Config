@@ -78,7 +78,6 @@
         fresh-editor
         fastfetch
         hyfetch
-        fetch
         xwayland-satellite
         fishPlugins.tide
         steam
