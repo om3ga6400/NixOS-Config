@@ -84,6 +84,13 @@
         enable = true;
         systemd.enable = true;
     };
+    
+    programs.dux-files = {
+        enable = true;
+        portal.enable = true;
+    };
+
+    services.udisks2.enable = true;
 
     services.displayManager.dux-greeter = {
         enable = true;
