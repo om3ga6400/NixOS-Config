@@ -66,6 +66,24 @@
     #   wget
     # ];
 
+    environment.systemPackages = with pkgs; [
+        ghostty
+        librewolf
+        fresh-editor
+    ];
+
+    programs.niri.enable = true;
+
+    programs.dux-shell = {
+        enable = true;
+        systemd.enable = true;
+    };
+
+    services.displayManager.dux-greeter = {
+        enable = true;
+        compositor.name = "niri";
+    };
+
     # Some programs need SUID wrappers, can be configured further or are
     # started in user sessions.
     # programs.mtr.enable = true;
