@@ -85,6 +85,7 @@
         equibop
         mpv
         obs-studio
+        proton-authenticator
     ];
 
     programs.niri.enable = true;
