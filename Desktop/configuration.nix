@@ -73,6 +73,7 @@
     ];
 
     programs.niri.enable = true;
+    programs.fish.enable = true;
 
     programs.dux-shell = {
         enable = true;
@@ -83,6 +84,8 @@
         enable = true;
         compositor.name = "niri";
     };
+    
+    users.defaultUserShell = pkgs.fish;
 
     # Some programs need SUID wrappers, can be configured further or are
     # started in user sessions.
