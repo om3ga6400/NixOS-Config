@@ -91,6 +91,7 @@
     };
 
     services.udisks2.enable = true;
+    services.power-profiles-daemon.enable = true;
 
     services.displayManager.dux-greeter = {
         enable = true;
