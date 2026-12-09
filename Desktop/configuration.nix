@@ -86,6 +86,7 @@
         mpv
         obs-studio
         proton-authenticator
+        adwaita-icon-theme
     ];
     
     fonts.packages = with pkgs; [
