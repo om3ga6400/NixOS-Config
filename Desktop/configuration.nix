@@ -87,6 +87,10 @@
         obs-studio
         proton-authenticator
     ];
+    
+    fonts.packages = with pkgs; [
+        nerd-fonts.jetbrains-mono
+    ];
 
     programs.niri.enable = true;
     programs.fish.enable = true;
