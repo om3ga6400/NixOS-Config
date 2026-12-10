@@ -91,6 +91,7 @@ sudo nixos-rebuild switch --upgrade
         obs-studio
         proton-authenticator
         adwaita-icon-theme
+        prismlauncher
     ];
     
     fonts.packages = with pkgs; [
