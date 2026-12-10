@@ -81,6 +81,11 @@
         fresh-editor
         xwayland-satellite
         fishPlugins.tide
+        adwaita-icon-theme
+    ];
+    
+    fonts.packages = with pkgs; [
+        nerd-fonts.jetbrains-mono
     ];
 
     programs.niri.enable = true;
@@ -95,7 +100,8 @@
         enable = true;
         portal.enable = true;
     };
-
+    
+    services.flatpak.enable = true;
     services.udisks2.enable = true;
     services.power-profiles-daemon.enable = true;
 
