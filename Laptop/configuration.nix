@@ -94,6 +94,7 @@
     programs.dux-shell = {
         enable = true;
         systemd.enable = true;
+        excludePackages = [pkgs.matugen pkgs.cava];
     };
     
     programs.dux-files = {
