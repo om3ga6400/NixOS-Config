@@ -92,6 +92,9 @@ sudo nixos-rebuild switch --upgrade
         proton-authenticator
         adwaita-icon-theme
         prismlauncher
+        vscode
+        git
+        unityhub
     ];
     
     fonts.packages = with pkgs; [
