@@ -47,6 +47,14 @@
         LC_TELEPHONE = "en_US.UTF-8";
         LC_TIME = "en_US.UTF-8";
     };
+    
+    # Console font
+    
+    console = {
+        earlySetup = true;
+        font = "ter-v24n";
+        packages = with pkgs; [terminus_font];
+      };
 
     # Configure keymap in X11
     services.xserver.xkb = {
@@ -90,7 +98,7 @@
 
     programs.niri.enable = true;
     programs.fish.enable = true;
-
+    
     programs.dux-shell = {
         enable = true;
         systemd.enable = true;
