@@ -14,7 +14,7 @@
     
     boot = {
         initrd.kernelModules = ["i915"];
-        #["nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm"];
+        # ["nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm"];
         loader = {
             efi.canTouchEfiVariables = true;
             grub = {
@@ -57,7 +57,7 @@
     
     console = {
         earlySetup = true;
-        font = "ter-v24n";
+        font = "ter-v22n";
         packages = with pkgs; [terminus_font];
       };
 
