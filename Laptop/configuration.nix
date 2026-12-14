@@ -11,12 +11,17 @@
         ];
 
     # Use the grub EFI boot loader.
-    boot.loader = {
-        efi.canTouchEfiVariables = true;
-        grub = {
-            enable = true;
-            efiSupport = true;
-            devices = ["nodev"];
+    
+    boot = {
+        initrd.kernelModules = ["i915"];
+        #["nvidia" "nvidia_modeset" "nvidia_uvm" "nvidia_drm"];
+        loader = {
+            efi.canTouchEfiVariables = true;
+            grub = {
+                enable = true;
+                efiSupport = true;
+                devices = ["nodev"];
+            };
         };
     };
 
