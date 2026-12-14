@@ -91,7 +91,7 @@ sudo nixos-rebuild switch --upgrade
     programs.dux-shell = {
         enable = true;
         systemd.enable = true;
-        excludePackages = [pkgs.matugen pkgs.cava];
+        excludePackages = [pkgs.cava];
     };
     
     programs.dux-files = {
