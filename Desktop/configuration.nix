@@ -24,6 +24,14 @@ sudo nixos-rebuild switch --upgrade
             devices = ["nodev"];
         };
     };
+    
+    # Console font
+    console = {
+        earlySetup = true;
+        font = "ter-v22n";
+        packages = with pkgs; [terminus_font];
+    };
+
 
     networking.hostName = "NixOS"; # Define your hostname.
     # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
@@ -95,6 +103,7 @@ sudo nixos-rebuild switch --upgrade
         vscode
         git
         unityhub
+        spotatui
     ];
     
     fonts.packages = with pkgs; [
