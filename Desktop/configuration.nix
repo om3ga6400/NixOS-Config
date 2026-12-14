@@ -32,7 +32,6 @@ sudo nixos-rebuild switch --upgrade
         packages = with pkgs; [terminus_font];
     };
 
-
     networking.hostName = "NixOS"; # Define your hostname.
     # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
