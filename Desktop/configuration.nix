@@ -135,5 +135,4 @@ sudo nixos-rebuild switch --upgrade
     #
 
     system.stateVersion = "26.11";
-
 }
