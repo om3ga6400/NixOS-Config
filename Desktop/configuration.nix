@@ -73,6 +73,7 @@ sudo nixos-rebuild switch --upgrade
         git
         unityhub
         spotatui
+        audacity
     ];
     
     fonts.packages = with pkgs; [
