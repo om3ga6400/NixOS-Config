@@ -74,7 +74,7 @@ sudo nixos-rebuild switch --upgrade
         spotatui
         audacity
         vscodium
-        wootilityq
+        wootility
     ];
     
     fonts.packages = with pkgs; [
